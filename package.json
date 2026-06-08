@@ -1,0 +1,16 @@
+{
+  "name": "api-crud-json-server",
+  "version": "1.0.0",
+  "description": "API CRUD con json-server y página web interactiva",
+  "main": "server.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000",
+    "dev": "json-server --watch db.json --port 3000 --host 0.0.0.0"
+  },
+  "keywords": ["crud", "api", "json-server"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

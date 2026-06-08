@@ -1,0 +1,64 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Juan García",
+      "email": "juan@example.com",
+      "ciudad": "Madrid",
+      "edad": 28
+    },
+    {
+      "id": 2,
+      "nombre": "María López",
+      "email": "maria@example.com",
+      "ciudad": "Barcelona",
+      "edad": 32
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Rodríguez",
+      "email": "carlos@example.com",
+      "ciudad": "Valencia",
+      "edad": 25
+    },
+    {
+      "nombre": "Miranda",
+      "email": "pmiri841@gmail.com",
+      "ciudad": "Chetumal",
+      "edad": 82,
+      "id": 4
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "titulo": "Introducción a JSON Server",
+      "contenido": "JSON Server es una herramienta excelente para crear APIs mock",
+      "autorId": 1,
+      "fecha": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "titulo": "Operaciones CRUD en JavaScript",
+      "contenido": "Aprende cómo hacer fetch requests para crear, leer, actualizar y eliminar datos",
+      "autorId": 2,
+      "fecha": "2024-01-16"
+    }
+  ],
+  "comentarios": [
+    {
+      "id": 1,
+      "texto": "Muy útil esta información",
+      "postId": 1,
+      "usuarioId": 2,
+      "fecha": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "texto": "Excelente explicación",
+      "postId": 2,
+      "usuarioId": 1,
+      "fecha": "2024-01-16"
+    }
+  ]
+}
